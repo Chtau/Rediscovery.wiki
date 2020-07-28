@@ -9,3 +9,5 @@
 [[Manager Settings|Manager-Settings]]
 
 [[Manager GUI Settings|Manager-GUI-Settings]]
+
+[[Control Panel Settings|Control-Panel-Settings]]
