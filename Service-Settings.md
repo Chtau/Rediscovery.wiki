@@ -35,9 +35,7 @@ You can change this Settings in the `appsettings.json` file.
 | ServerCertificateFriendlyName | - |
 | DatabasePath | Save path for the Service SQLite Database |
 | RemoteLogger | Log Level for the remote logger |
-| RemoteLoggerModuleName | Remote logger module name |
 | AppDataFolder | Folder name in AppData |
-| ServiceDisplayName | Name used instead of the Machine name |
 | FirewallRuleName | Name used for the Firewall rule |
 | Plugins | Array to plugin directories |
 
