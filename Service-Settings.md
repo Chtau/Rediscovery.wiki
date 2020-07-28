@@ -7,7 +7,6 @@ You can change this Settings in the `appsettings.json` file.
 | Key | Description |
 | ----------- | ----------- |
 | Secret | Additional salt for password hashing |
-| PasswordKeyLength | Password length |
 | AnonymousLogin | Allow anonymous device login |
 
 
